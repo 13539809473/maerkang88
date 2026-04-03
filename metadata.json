@@ -1,0 +1,5 @@
+{
+  "name": "Text Embedding Explorer",
+  "description": "Upload text files to generate and visualize embeddings using Gemini Embedding models.",
+  "requestFramePermissions": []
+}
