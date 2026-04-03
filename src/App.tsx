@@ -489,7 +489,7 @@ export default function App() {
         </main>
 
         <footer className="mt-20 py-8 border-t border-slate-200 text-center text-slate-400 text-sm">
-          基于 Google Gemini Embedding 2 & Flash 3 模型构建 • 语义向量全景可视化
+           AI是怎么识别数据的-向量语义转义-相似度算法应用分析          
         </footer>
       </div>
     </div>
