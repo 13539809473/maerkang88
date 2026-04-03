@@ -11,6 +11,7 @@ import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip as RechartsTooltip, ResponsiveContainer, 
   ScatterChart, Scatter, ZAxis, Cell, AreaChart, Area, Radar, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis
 } from 'recharts';
+import { Analytics } from '@vercel/analytics/react';
 
 interface EmbeddingResult {
   text: string;
@@ -492,6 +493,7 @@ export default function App() {
            AI是怎么识别数据的-向量语义转义-相似度算法应用分析          
         </footer>
       </div>
+      <Analytics />
     </div>
   );
 }
